@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Complete API Quickstart & 14-Endpoint Reference — Google SERP API</title>
+  <meta name="description" content="Code snippets in cURL, Node.js, and Python plus parameters, pagination, and error handling across all 14 endpoints." />
+  <link rel="canonical" href="https://nettyev.github.io/api-docs/serp-quickstart.html" />
+  <link rel="icon" type="image/png" href="https://nettyev.github.io/api-docs/cover-serp-quickstart.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nettyev.github.io/api-docs/serp-quickstart.html" />
+  <meta property="og:title" content="Complete API Quickstart & 14-Endpoint Reference" />
+  <meta property="og:description" content="Code snippets in cURL, Node.js, and Python plus parameters, pagination, and error handling across all 14 endpoints." />
+  <meta property="og:image" content="https://nettyev.github.io/api-docs/cover-serp-quickstart.png" />
+  <meta property="og:image:secure_url" content="https://nettyev.github.io/api-docs/cover-serp-quickstart.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="952" />
+  <meta property="og:image:height" content="500" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Complete API Quickstart & 14-Endpoint Reference" />
+  <meta name="twitter:description" content="Code snippets in cURL, Node.js, and Python plus parameters, pagination, and error handling across all 14 endpoints." />
+  <meta name="twitter:image" content="https://nettyev.github.io/api-docs/cover-serp-quickstart.png" />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px; color: #0f172a; line-height: 1.6; background: #f8fafc; }
+    .hero { width: 100%; border-radius: 12px; box-shadow: 0 8px 24px rgba(15,23,42,0.12); margin-bottom: 28px; }
+    h1 { font-size: 2rem; margin: 0 0 8px; }
+    h2 { margin-top: 28px; border-bottom: 1px solid #cbd5e1; padding-bottom: 6px; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px 16px; border-radius: 8px; overflow-x: auto; font-size: 13px; }
+    code { font-family: ui-monospace, Menlo, monospace; background: #e2e8f0; padding: 2px 5px; border-radius: 4px; font-size: 0.9em; }
+    pre code { background: transparent; padding: 0; }
+  </style>
+</head>
+<body>
+  <img class="hero" src="https://nettyev.github.io/api-docs/cover-serp-quickstart.png" alt="Complete API Quickstart & 14-Endpoint Reference" />
+  <h1>Complete Google SERP API Quickstart &amp; 14-Endpoint Reference</h1>
+<p>Access real-time Google Search results in clean, structured JSON across Web, Maps Places, News, Images, Videos, Shopping, Scholar, Jobs, AI Overviews, PAA FAQs, Knowledge Panels, Ads, and Autocomplete.</p>
+<h2>cURL Quickstart</h2>
+<pre><code>curl --request GET \
+  --url 'https://YOUR_RAPIDAPI_HOST/search?q=cloud+computing&amp;gl=us&amp;hl=en&amp;num=10' \
+  --header 'x-rapidapi-host: YOUR_RAPIDAPI_HOST' \
+  --header 'x-rapidapi-key: YOUR_RAPIDAPI_KEY'</code></pre>
+<h2>Core Endpoints</h2>
+<ul>
+  <li><code>GET /search</code> — Organic web results, AI Overviews, PAA, Knowledge Graph, and related searches</li>
+  <li><code>GET /places</code> — Google Maps &amp; Local 3-Pack business listings</li>
+  <li><code>GET /news</code>, <code>/images</code>, <code>/videos</code>, <code>/shopping</code>, <code>/scholar</code>, <code>/jobs</code></li>
+  <li><code>GET /ai-overview</code>, <code>/paa</code>, <code>/knowledge-panel</code>, <code>/ads</code>, <code>/autocomplete</code></li>
+</ul>
+</body>
+</html>
