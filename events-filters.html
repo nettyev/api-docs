@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Date, Virtual & City Geo-Targeting Guide — Google Events Search API</title>
+  <meta name="description" content="Filter events by date (today, weekend, month), is_virtual, location, gl, hl, and start pagination." />
+  <link rel="canonical" href="https://nettyev.github.io/api-docs/events-filters.html" />
+  <link rel="icon" type="image/png" href="https://nettyev.github.io/api-docs/cover-filters.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nettyev.github.io/api-docs/events-filters.html" />
+  <meta property="og:title" content="Date, Virtual & City Geo-Targeting Guide" />
+  <meta property="og:description" content="Filter events by date (today, weekend, month), is_virtual, location, gl, hl, and start pagination." />
+  <meta property="og:image" content="https://nettyev.github.io/api-docs/cover-filters.png" />
+  <meta property="og:image:secure_url" content="https://nettyev.github.io/api-docs/cover-filters.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="952" />
+  <meta property="og:image:height" content="500" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Date, Virtual & City Geo-Targeting Guide" />
+  <meta name="twitter:description" content="Filter events by date (today, weekend, month), is_virtual, location, gl, hl, and start pagination." />
+  <meta name="twitter:image" content="https://nettyev.github.io/api-docs/cover-filters.png" />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px; color: #0f172a; line-height: 1.6; background: #f8fafc; }
+    .hero { width: 100%; border-radius: 12px; box-shadow: 0 8px 24px rgba(15,23,42,0.12); margin-bottom: 28px; }
+    h1 { font-size: 2rem; margin: 0 0 8px; }
+    h2 { margin-top: 28px; border-bottom: 1px solid #cbd5e1; padding-bottom: 6px; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px 16px; border-radius: 8px; overflow-x: auto; font-size: 13px; }
+    code { font-family: ui-monospace, Menlo, monospace; background: #e2e8f0; padding: 2px 5px; border-radius: 4px; font-size: 0.9em; }
+    pre code { background: transparent; padding: 0; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; margin: 14px 0; }
+    th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+    th { background: #eff6ff; }
+  </style>
+</head>
+<body>
+  <img class="hero" src="https://nettyev.github.io/api-docs/cover-filters.png" alt="Date, Virtual & City Geo-Targeting Guide" />
+  <h1>Date, Virtual &amp; City-Level Geo-Targeting Filters</h1>
+<p>Precision-filter Google Events results by timeframe, virtual attendance, country, language, and city.</p>
+<h2>Date Filters (<code>date</code>)</h2>
+<ul>
+  <li><code>any</code> — All upcoming events (default)</li>
+  <li><code>today</code>, <code>tomorrow</code> — Immediate daily windows</li>
+  <li><code>week</code>, <code>weekend</code>, <code>next_week</code> — Weekly planning</li>
+  <li><code>month</code>, <code>next_month</code> — Long-horizon discovery</li>
+</ul>
+<h2>Virtual Events &amp; Localization</h2>
+<ul>
+  <li><code>is_virtual=true</code> — Online webinars, livestreams, and remote workshops</li>
+  <li><code>gl</code> &amp; <code>hl</code> — Country and language localization (e.g. <code>gl=gb&amp;hl=en</code>)</li>
+  <li><code>start</code> — Pagination offset (<code>0</code>, <code>10</code>, <code>20</code>, ...)</li>
+</ul>
+</body>
+</html>
