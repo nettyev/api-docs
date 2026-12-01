@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quickstart &amp; Endpoints Reference — Google News &amp; Local News API</title>
+  <meta name="description" content="Quickstart in cURL, JavaScript, and Python plus full reference for all 7 Google News &amp; Local News API endpoints." />
+  <link rel="canonical" href="https://nettyev.github.io/api-docs/news-quickstart.html" />
+  <link rel="icon" type="image/png" href="https://nettyev.github.io/api-docs/cover-quickstart.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nettyev.github.io/api-docs/news-quickstart.html" />
+  <meta property="og:title" content="Quickstart &amp; Endpoints Reference" />
+  <meta property="og:description" content="Quickstart in cURL, JavaScript, and Python plus full reference for all 7 Google News &amp; Local News API endpoints." />
+  <meta property="og:image" content="https://nettyev.github.io/api-docs/cover-quickstart.png" />
+  <meta property="og:image:secure_url" content="https://nettyev.github.io/api-docs/cover-quickstart.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="952" />
+  <meta property="og:image:height" content="500" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Quickstart &amp; Endpoints Reference" />
+  <meta name="twitter:description" content="Quickstart in cURL, JavaScript, and Python plus full reference for all 7 Google News &amp; Local News API endpoints." />
+  <meta name="twitter:image" content="https://nettyev.github.io/api-docs/cover-quickstart.png" />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px; color: #0f172a; line-height: 1.6; background: #f8fafc; }
+    .hero { width: 100%; border-radius: 12px; box-shadow: 0 8px 24px rgba(15,23,42,0.12); margin-bottom: 28px; }
+    h1 { font-size: 2rem; margin: 0 0 8px; }
+    h2 { margin-top: 28px; border-bottom: 1px solid #cbd5e1; padding-bottom: 6px; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px 16px; border-radius: 8px; overflow-x: auto; font-size: 13px; }
+    code { font-family: ui-monospace, Menlo, monospace; background: #e2e8f0; padding: 2px 5px; border-radius: 4px; font-size: 0.9em; }
+    pre code { background: transparent; padding: 0; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; margin: 14px 0; }
+    th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+    th { background: #eff6ff; }
+  </style>
+</head>
+<body>
+  <img class="hero" src="https://nettyev.github.io/api-docs/cover-quickstart.png" alt="Quickstart &amp; Endpoints Reference" />
+  <h1>Google News &amp; Local News API — Quickstart &amp; Endpoints</h1>
+  <p>Extract real-time global headlines, topic feeds, sub-sections, geo-targeted local news, and full story coverage clusters in clean JSON.</p>
+  <table><thead><tr><th>Endpoint</th><th>Purpose</th><th>Required</th></tr></thead><tbody>
+    <tr><td><code>GET /search</code></td><td>Keyword news search with <code>time_published</code> filter</td><td><code>query</code></td></tr>
+    <tr><td><code>GET /top-headlines</code></td><td>Top headlines for a country and language</td><td>—</td></tr>
+    <tr><td><code>GET /topic-headlines</code></td><td>Topic feeds (WORLD, BUSINESS, TECHNOLOGY, SPORTS, etc.)</td><td><code>topic</code></td></tr>
+    <tr><td><code>GET /topic-news-by-section</code></td><td>Sub-section headlines within a topic</td><td><code>topic</code>, <code>section</code></td></tr>
+    <tr><td><code>GET /local-headlines</code></td><td>Geo-targeted local news by city, state, or region</td><td><code>query</code></td></tr>
+    <tr><td><code>GET /full-story-coverage</code></td><td>All related articles in a Google News story cluster</td><td><code>story</code></td></tr>
+    <tr><td><code>GET /language-list</code></td><td>Supported language codes for a country</td><td>—</td></tr>
+  </tbody></table>
+  <h2>cURL Quickstart</h2>
+  <pre><code>curl --request GET \
+  --url 'https://YOUR_RAPIDAPI_HOST/search?query=Football&amp;limit=10&amp;time_published=anytime&amp;country=US&amp;lang=en' \
+  --header 'x-rapidapi-host: YOUR_RAPIDAPI_HOST' \
+  --header 'x-rapidapi-key: YOUR_RAPIDAPI_KEY'</code></pre>
+  <h2>Python (requests)</h2>
+  <pre><code>import os, requests
+
+res = requests.get(
+    "https://YOUR_RAPIDAPI_HOST/top-headlines",
+    params={"country": "US", "lang": "en", "limit": 20},
+    headers={"x-rapidapi-host": os.environ["RAPIDAPI_HOST"], "x-rapidapi-key": os.environ["RAPIDAPI_KEY"]},
+    timeout=30,
+).json()
+for art in res.get("data", []):
+    print(art["published_datetime_utc"], art["source_name"], "-", art["title"])</code></pre>
+
+<hr style="margin: 36px 0; border: 0; border-top: 1px solid #cbd5e1;" />
+<h2>Need Custom Datasets or Higher Volume?</h2>
+<p>Looking for a custom news feed, higher rate limits, or a dedicated high-volume plan? Click <strong>Contact Provider</strong> on any of our RapidAPI listings to request a custom dataset or private plan.</p>
+<h2>More APIs by darkgreenev</h2>
+<table>
+  <thead><tr><th>API</th><th>Use Case</th><th>RapidAPI Link</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Google SERP</strong></td><td>14 real-time Google Search, Maps, News, Shopping, AI Overview &amp; Scholar endpoints</td><td><a href="https://rapidapi.com/darkgreenev/api/google-serp11" target="_blank">Open Google SERP</a></td></tr>
+    <tr><td><strong>Local Business Data</strong></td><td>15 Google Maps POI, area tiling, email/social enrichment, reviews &amp; photos endpoints</td><td><a href="https://rapidapi.com/darkgreenev/api/local-business-data4" target="_blank">Open Local Business Data</a></td></tr>
+    <tr><td><strong>Google Events Search API</strong></td><td>Real-time public &amp; virtual events, date/geo filters, and ticket links</td><td><a href="https://rapidapi.com/darkgreenev/api/google-events-search-api" target="_blank">Open Google Events Search API</a></td></tr>
+  </tbody>
+</table>
+</body>
+</html>
