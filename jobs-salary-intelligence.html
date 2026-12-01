@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Salary Estimates &amp; Compensation Benchmarks — Google Jobs Search API</title>
+  <meta name="description" content="Benchmark role and company compensation ranges with /estimated-salary and /company-job-salary." />
+  <link rel="canonical" href="https://nettyev.github.io/api-docs/jobs-salary-intelligence.html" />
+  <link rel="icon" type="image/png" href="https://nettyev.github.io/api-docs/cover-ai.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nettyev.github.io/api-docs/jobs-salary-intelligence.html" />
+  <meta property="og:title" content="Salary Estimates &amp; Compensation Benchmarks" />
+  <meta property="og:description" content="Benchmark role and company compensation ranges with /estimated-salary and /company-job-salary." />
+  <meta property="og:image" content="https://nettyev.github.io/api-docs/cover-ai.png" />
+  <meta property="og:image:secure_url" content="https://nettyev.github.io/api-docs/cover-ai.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="952" />
+  <meta property="og:image:height" content="500" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Salary Estimates &amp; Compensation Benchmarks" />
+  <meta name="twitter:description" content="Benchmark role and company compensation ranges with /estimated-salary and /company-job-salary." />
+  <meta name="twitter:image" content="https://nettyev.github.io/api-docs/cover-ai.png" />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px; color: #0f172a; line-height: 1.6; background: #f8fafc; }
+    .hero { width: 100%; border-radius: 12px; box-shadow: 0 8px 24px rgba(15,23,42,0.12); margin-bottom: 28px; }
+    h1 { font-size: 2rem; margin: 0 0 8px; }
+    h2 { margin-top: 28px; border-bottom: 1px solid #cbd5e1; padding-bottom: 6px; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px 16px; border-radius: 8px; overflow-x: auto; font-size: 13px; }
+    code { font-family: ui-monospace, Menlo, monospace; background: #e2e8f0; padding: 2px 5px; border-radius: 4px; font-size: 0.9em; }
+    pre code { background: transparent; padding: 0; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; margin: 14px 0; }
+    th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+    th { background: #eff6ff; }
+  </style>
+</head>
+<body>
+  <img class="hero" src="https://nettyev.github.io/api-docs/cover-ai.png" alt="Salary Estimates &amp; Compensation Benchmarks" />
+  <h1>Salary Estimates &amp; Compensation Benchmarks</h1>
+  <p>Query real-time market compensation ranges by job title, location, and company.</p>
+  <pre><code>const sal = await fetch("https://YOUR_RAPIDAPI_HOST/company-job-salary?company=Amazon&amp;job_title=software+developer", {
+  headers: { "x-rapidapi-host": process.env.RAPIDAPI_HOST, "x-rapidapi-key": process.env.RAPIDAPI_KEY }
+}).then(r =&gt; r.json());
+console.log(sal.data[0]);</code></pre>
+
+<hr style="margin: 36px 0; border: 0; border-top: 1px solid #cbd5e1;" />
+<h2>Need Custom Datasets or Higher Volume?</h2>
+<p>Looking for custom job feeds, higher rate limits, or a dedicated high-volume plan? Click <strong>Contact Provider</strong> on any of our RapidAPI listings to request a custom dataset or private plan.</p>
+<h2>More APIs by darkgreenev</h2>
+<table>
+  <thead><tr><th>API</th><th>Use Case</th><th>RapidAPI Link</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Google SERP</strong></td><td>14 real-time Google Search, Maps, News, Shopping, AI Overview &amp; Scholar endpoints</td><td><a href="https://rapidapi.com/darkgreenev/api/google-serp11" target="_blank">Open Google SERP</a></td></tr>
+    <tr><td><strong>Local Business Data</strong></td><td>15 Google Maps POI, area tiling, email/social enrichment, reviews &amp; photos endpoints</td><td><a href="https://rapidapi.com/darkgreenev/api/local-business-data4" target="_blank">Open Local Business Data</a></td></tr>
+    <tr><td><strong>Google Events Search API</strong></td><td>Real-time public &amp; virtual events, date/geo filters, and ticket links</td><td><a href="https://rapidapi.com/darkgreenev/api/google-events-search-api" target="_blank">Open Google Events Search API</a></td></tr>
+    <tr><td><strong>Google News &amp; Local News API</strong></td><td>Global headlines, topic feeds, geo-targeted local news &amp; story clusters</td><td><a href="https://rapidapi.com/darkgreenev/api/google-news-local-news-api" target="_blank">Open Google News &amp; Local News API</a></td></tr>
+    <tr><td><strong>Google Maps Local Rank Tracker API</strong></td><td>Geo-grid Google Business Profile rank tracking &amp; Share of Local Voice</td><td><a href="https://rapidapi.com/darkgreenev/api/google-maps-local-rank-tracker-api" target="_blank">Open Local Rank Tracker</a></td></tr>
+  </tbody>
+</table>
+</body>
+</html>
