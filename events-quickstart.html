@@ -36,23 +36,38 @@
 <body>
   <img class="hero" src="https://nettyev.github.io/api-docs/cover-quickstart.png" alt="Quickstart & Endpoints Reference" />
   <h1>Google Events Search API — Quickstart &amp; Endpoints</h1>
-<p>Discover concerts, festivals, conferences, sports, and virtual events worldwide in real-time structured JSON.</p>
+<p>Discover conferences, workshops, festivals, meetups, sports, and virtual events worldwide in real-time structured JSON.</p>
 <table><thead><tr><th>Endpoint</th><th>Purpose</th><th>Required</th></tr></thead><tbody>
   <tr><td><code>GET /search-events</code></td><td>Search upcoming public and virtual events</td><td><code>query</code></td></tr>
   <tr><td><code>GET /event-details</code></td><td>Fetch ticket links, venue info, and descriptions</td><td><code>event_id</code></td></tr>
 </tbody></table>
 <h2>cURL Quickstart</h2>
 <pre><code>curl --request GET \
-  --url 'https://YOUR_RAPIDAPI_HOST/search-events?query=concerts+in+austin&amp;date=weekend&amp;gl=us&amp;hl=en' \
+  --url 'https://YOUR_RAPIDAPI_HOST/search-events?query=Tech+conferences+in+San+Francisco&amp;date=month&amp;gl=us&amp;hl=en' \
   --header 'x-rapidapi-host: YOUR_RAPIDAPI_HOST' \
   --header 'x-rapidapi-key: YOUR_RAPIDAPI_KEY'</code></pre>
 <h2>JavaScript (fetch)</h2>
-<pre><code>const res = await fetch("https://YOUR_RAPIDAPI_HOST/search-events?query=concerts+in+austin&amp;date=week", {
+<pre><code>const res = await fetch("https://YOUR_RAPIDAPI_HOST/search-events?query=Tech+conferences+in+San+Francisco&amp;date=month", {
   headers: { "x-rapidapi-host": process.env.RAPIDAPI_HOST, "x-rapidapi-key": process.env.RAPIDAPI_KEY }
 });
 const { data } = await res.json();
 const details = await fetch(`https://YOUR_RAPIDAPI_HOST/event-details?event_id=${encodeURIComponent(data[0].event_id)}`, {
   headers: { "x-rapidapi-host": process.env.RAPIDAPI_HOST, "x-rapidapi-key": process.env.RAPIDAPI_KEY }
 }).then(r =&gt; r.json());</code></pre>
+
+
+<hr style="margin: 36px 0; border: 0; border-top: 1px solid #cbd5e1;" />
+<h2>Need Custom Datasets or Higher Volume?</h2>
+<p>Looking for a full city, state, or country extract (e.g., all businesses in a category) or a dedicated high-volume plan? Click <strong>Contact Provider</strong> on any of our RapidAPI listings to request a custom dataset or private plan.</p>
+<h2>More APIs by darkgreenev</h2>
+<table>
+  <thead><tr><th>API</th><th>Use Case</th><th>RapidAPI Link</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Google SERP</strong></td><td>14 real-time Google Search, Maps, News, Shopping, AI Overview &amp; Scholar endpoints</td><td><a href="https://rapidapi.com/darkgreenev/api/google-serp11" target="_blank">Open Google SERP</a></td></tr>
+    <tr><td><strong>Local Business Data</strong></td><td>15 Google Maps POI, area tiling, email/social enrichment, reviews &amp; photos endpoints</td><td><a href="https://rapidapi.com/darkgreenev/api/local-business-data4" target="_blank">Open Local Business Data</a></td></tr>
+    <tr><td><strong>Google Events Search API</strong></td><td>Real-time public &amp; virtual events, date/geo filters, and ticket links</td><td><a href="https://rapidapi.com/darkgreenev/api/google-events-search-api" target="_blank">Open Google Events Search API</a></td></tr>
+  </tbody>
+</table>
+
 </body>
 </html>
