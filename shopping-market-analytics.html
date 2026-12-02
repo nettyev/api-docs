@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Market Price Analytics &amp; Filtering Guide — Google Shopping API</title>
+  <meta name="description" content="Compute min, max, average, median prices and filter Google Shopping results by price range, condition, free shipping, and on_sale." />
+  <link rel="canonical" href="https://nettyev.github.io/api-docs/shopping-market-analytics.html" />
+  <link rel="icon" type="image/png" href="https://nettyev.github.io/api-docs/cover-filters.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nettyev.github.io/api-docs/shopping-market-analytics.html" />
+  <meta property="og:title" content="Market Price Analytics &amp; Filtering Guide" />
+  <meta property="og:description" content="Compute min, max, average, median prices and filter Google Shopping results by price range, condition, free shipping, and on_sale." />
+  <meta property="og:image" content="https://nettyev.github.io/api-docs/cover-filters.png" />
+  <meta property="og:image:secure_url" content="https://nettyev.github.io/api-docs/cover-filters.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="952" />
+  <meta property="og:image:height" content="500" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Market Price Analytics &amp; Filtering Guide" />
+  <meta name="twitter:description" content="Compute min, max, average, median prices and filter Google Shopping results by price range, condition, free shipping, and on_sale." />
+  <meta name="twitter:image" content="https://nettyev.github.io/api-docs/cover-filters.png" />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px; color: #0f172a; line-height: 1.6; background: #f8fafc; }
+    .hero { width: 100%; border-radius: 12px; box-shadow: 0 8px 24px rgba(15,23,42,0.12); margin-bottom: 28px; }
+    h1 { font-size: 2rem; margin: 0 0 8px; }
+    h2 { margin-top: 28px; border-bottom: 1px solid #cbd5e1; padding-bottom: 6px; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px 16px; border-radius: 8px; overflow-x: auto; font-size: 13px; }
+    code { font-family: ui-monospace, Menlo, monospace; background: #e2e8f0; padding: 2px 5px; border-radius: 4px; font-size: 0.9em; }
+    pre code { background: transparent; padding: 0; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; margin: 14px 0; }
+    th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+    th { background: #eff6ff; }
+  </style>
+</head>
+<body>
+  <img class="hero" src="https://nettyev.github.io/api-docs/cover-filters.png" alt="Market Price Analytics &amp; Filtering Guide" />
+  <h1>Market Price Analytics &amp; Filtering Guide</h1>
+  <p>Use <code>/price-stats</code> for instant market intelligence and <code>/search</code> filters to narrow results by price, condition, shipping, and discounts.</p>
+  <table><thead><tr><th>Parameter</th><th>Values</th><th>Description</th></tr></thead><tbody>
+    <tr><td><code>min_price</code> / <code>max_price</code></td><td>number</td><td>Filter offers by extracted numeric price</td></tr>
+    <tr><td><code>condition</code></td><td><code>all</code>, <code>new</code>, <code>used</code>, <code>refurbished</code></td><td>Filter by item condition</td></tr>
+    <tr><td><code>free_shipping</code></td><td><code>true</code> / <code>false</code></td><td>Only return offers with free shipping</td></tr>
+    <tr><td><code>on_sale</code></td><td><code>true</code> / <code>false</code></td><td>Only return discounted / on-sale offers</td></tr>
+    <tr><td><code>sort_by</code></td><td><code>relevance</code>, <code>price_asc</code>, <code>price_desc</code>, <code>rating</code></td><td>Sort matching offers</td></tr>
+  </tbody></table>
+  <h2>Market Price Stats Example (<code>/price-stats</code>)</h2>
+  <pre><code>curl --request GET \
+  --url 'https://real-time-google-shopping-product-search-api.p.rapidapi.com/price-stats?query=mechanical+keyboard&amp;country=us&amp;limit=25' \
+  --header 'x-rapidapi-host: real-time-google-shopping-product-search-api.p.rapidapi.com' \
+  --header 'x-rapidapi-key: YOUR_RAPIDAPI_KEY'</code></pre>
+</body>
+</html>
