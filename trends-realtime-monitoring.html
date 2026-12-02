@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Real-Time Trending Searches &amp; Autocomplete — Google Trends API</title>
+  <meta name="description" content="Track live daily trending searches, approximate traffic, news links, and topic autocomplete suggestions." />
+  <link rel="canonical" href="https://nettyev.github.io/api-docs/trends-realtime-monitoring.html" />
+  <link rel="icon" type="image/png" href="https://nettyev.github.io/api-docs/cover-filters.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nettyev.github.io/api-docs/trends-realtime-monitoring.html" />
+  <meta property="og:title" content="Real-Time Trending Searches &amp; Autocomplete" />
+  <meta property="og:description" content="Track live daily trending searches, approximate traffic, news links, and topic autocomplete suggestions." />
+  <meta property="og:image" content="https://nettyev.github.io/api-docs/cover-filters.png" />
+  <meta property="og:image:secure_url" content="https://nettyev.github.io/api-docs/cover-filters.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="952" />
+  <meta property="og:image:height" content="500" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Real-Time Trending Searches &amp; Autocomplete" />
+  <meta name="twitter:description" content="Track live daily trending searches, approximate traffic, news links, and topic autocomplete suggestions." />
+  <meta name="twitter:image" content="https://nettyev.github.io/api-docs/cover-filters.png" />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px; color: #0f172a; line-height: 1.6; background: #f8fafc; }
+    .hero { width: 100%; border-radius: 12px; box-shadow: 0 8px 24px rgba(15,23,42,0.12); margin-bottom: 28px; }
+    h1 { font-size: 2rem; margin: 0 0 8px; }
+    h2 { margin-top: 28px; border-bottom: 1px solid #cbd5e1; padding-bottom: 6px; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px 16px; border-radius: 8px; overflow-x: auto; font-size: 13px; }
+    code { font-family: ui-monospace, Menlo, monospace; background: #e2e8f0; padding: 2px 5px; border-radius: 4px; font-size: 0.9em; }
+    pre code { background: transparent; padding: 0; }
+  </style>
+</head>
+<body>
+  <img class="hero" src="https://nettyev.github.io/api-docs/cover-filters.png" alt="Real-Time Trending Searches" />
+  <h1>Real-Time Trending Searches &amp; Autocomplete</h1>
+  <p>Monitor live breaking search trends by country via <code>/trending-now</code> and resolve entity MIDs with <code>/autocomplete</code>.</p>
+  <h2>Trending Now (<code>/trending-now</code>)</h2>
+  <pre><code>curl --request GET \
+  --url 'https://YOUR_RAPIDAPI_HOST/trending-now?geo=US&amp;limit=20' \
+  --header 'x-rapidapi-host: YOUR_RAPIDAPI_HOST' \
+  --header 'x-rapidapi-key: YOUR_RAPIDAPI_KEY'</code></pre>
+</body>
+</html>
