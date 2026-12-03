@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Scholar Cited-By Graphs &amp; Patent Prior-Art Citations — Research API</title>
+  <meta name="description" content="Chain Google Scholar cluster IDs and backward/forward patent citations for literature reviews and FTO analysis." />
+  <link rel="canonical" href="https://nettyev.github.io/api-docs/citations-and-prior-art.html" />
+  <link rel="icon" type="image/png" href="https://nettyev.github.io/api-docs/cover-filters.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nettyev.github.io/api-docs/citations-and-prior-art.html" />
+  <meta property="og:title" content="Scholar Cited-By Graphs &amp; Patent Prior-Art Citations" />
+  <meta property="og:description" content="Chain Google Scholar cluster IDs and backward/forward patent citations for literature reviews and FTO analysis." />
+  <meta property="og:image" content="https://nettyev.github.io/api-docs/cover-filters.png" />
+  <meta property="og:image:secure_url" content="https://nettyev.github.io/api-docs/cover-filters.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="952" />
+  <meta property="og:image:height" content="500" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Scholar Cited-By Graphs &amp; Patent Prior-Art Citations" />
+  <meta name="twitter:description" content="Chain Google Scholar cluster IDs and backward/forward patent citations for literature reviews and FTO analysis." />
+  <meta name="twitter:image" content="https://nettyev.github.io/api-docs/cover-filters.png" />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px; color: #0f172a; line-height: 1.6; background: #f8fafc; }
+    .hero { width: 100%; border-radius: 12px; box-shadow: 0 8px 24px rgba(15,23,42,0.12); margin-bottom: 28px; }
+    h1 { font-size: 2rem; margin: 0 0 8px; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px 16px; border-radius: 8px; overflow-x: auto; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <img class="hero" src="https://nettyev.github.io/api-docs/cover-filters.png" alt="Scholar Cited-By Graphs &amp; Patent Prior-Art Citations" />
+  <h1>Scholar Cited-By Graphs &amp; Patent Prior-Art Citations</h1>
+  <p>Use <code>/scholar/cited-by</code> with any paper's <code>cluster_id</code> to map academic impact, and <code>/patents/citations</code> with <code>direction=backward|forward|both</code> to trace prior art and downstream inventions.</p>
+  <pre><code>curl -s "https://google-scholar-patents-real-time-research-api.p.rapidapi.com/patents/citations?patent_id=US10000000B2&amp;direction=both&amp;limit=20" \
+  -H "X-RapidAPI-Key: YOUR_RAPIDAPI_KEY" \
+  -H "X-RapidAPI-Host: google-scholar-patents-real-time-research-api.p.rapidapi.com"</code></pre>
+</body>
+</html>
