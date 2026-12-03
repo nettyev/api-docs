@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quickstart &amp; Endpoints Reference — Google Keyword Research &amp; SERP Intent API</title>
+  <meta name="description" content="Quickstart in cURL and Python plus full reference for all 6 Google Keyword Research, Autocomplete &amp; SERP Intent API endpoints." />
+  <link rel="canonical" href="https://nettyev.github.io/api-docs/keywords-quickstart.html" />
+  <link rel="icon" type="image/png" href="https://nettyev.github.io/api-docs/cover-quickstart.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nettyev.github.io/api-docs/keywords-quickstart.html" />
+  <meta property="og:title" content="Quickstart &amp; Endpoints Reference" />
+  <meta property="og:description" content="Quickstart in cURL and Python plus full reference for all 6 Google Keyword Research, Autocomplete &amp; SERP Intent API endpoints." />
+  <meta property="og:image" content="https://nettyev.github.io/api-docs/cover-quickstart.png" />
+  <meta property="og:image:secure_url" content="https://nettyev.github.io/api-docs/cover-quickstart.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="952" />
+  <meta property="og:image:height" content="500" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Quickstart &amp; Endpoints Reference" />
+  <meta name="twitter:description" content="Quickstart in cURL and Python plus full reference for all 6 Google Keyword Research, Autocomplete &amp; SERP Intent API endpoints." />
+  <meta name="twitter:image" content="https://nettyev.github.io/api-docs/cover-quickstart.png" />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px; color: #0f172a; line-height: 1.6; background: #f8fafc; }
+    .hero { width: 100%; border-radius: 12px; box-shadow: 0 8px 24px rgba(15,23,42,0.12); margin-bottom: 28px; }
+    h1 { font-size: 2rem; margin: 0 0 8px; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px 16px; border-radius: 8px; overflow-x: auto; font-size: 13px; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; margin: 14px 0; }
+    th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+    th { background: #eff6ff; }
+  </style>
+</head>
+<body>
+  <img class="hero" src="https://nettyev.github.io/api-docs/cover-quickstart.png" alt="Quickstart &amp; Endpoints Reference" />
+  <h1>Google Keyword Research, Autocomplete &amp; SERP Intent API — Quickstart</h1>
+  <p>Extract real-time Google Autocomplete predictions, concurrent a–z &amp; question long-tail keyword expansions, People Also Ask (PAA), Related Searches, and automated SERP Search Intent classification in clean JSON.</p>
+  <table><thead><tr><th>Endpoint</th><th>Purpose</th><th>Required</th></tr></thead><tbody>
+    <tr><td><code>GET /keywords/autocomplete</code></td><td>Real-time Google Suggest predictions</td><td><code>query</code></td></tr>
+    <tr><td><code>GET /keywords/expand</code></td><td>Concurrent long-tail expansion (questions, modifiers, a–z)</td><td><code>query</code></td></tr>
+    <tr><td><code>GET /keywords/people-also-ask</code></td><td>Live People Also Ask questions, snippets &amp; source URLs</td><td><code>query</code></td></tr>
+    <tr><td><code>GET /keywords/related</code></td><td>Semantic Related Searches refinement pills</td><td><code>query</code></td></tr>
+    <tr><td><code>GET /keywords/serp-intent</code></td><td>Search intent classification &amp; SERP feature audit</td><td><code>query</code></td></tr>
+    <tr><td><code>GET /keywords/overview</code></td><td>All-in-one keyword research &amp; intent brief</td><td><code>query</code></td></tr>
+  </tbody></table>
+  <pre><code>curl -s "https://google-keyword-research-autocomplete-serp-intent-api.p.rapidapi.com/keywords/autocomplete?query=crm+software&amp;gl=us&amp;hl=en" \
+  -H "X-RapidAPI-Key: YOUR_RAPIDAPI_KEY" \
+  -H "X-RapidAPI-Host: google-keyword-research-autocomplete-serp-intent-api.p.rapidapi.com"</code></pre>
+</body>
+</html>
