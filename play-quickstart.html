@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quickstart &amp; Endpoints Reference — Google Play Store Real-Time Data &amp; Reviews API</title>
+  <meta name="description" content="Quickstart in cURL and Python plus full reference for all 6 Google Play Store API endpoints." />
+  <link rel="canonical" href="https://nettyev.github.io/api-docs/play-quickstart.html" />
+  <link rel="icon" type="image/png" href="https://nettyev.github.io/api-docs/cover-quickstart.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nettyev.github.io/api-docs/play-quickstart.html" />
+  <meta property="og:title" content="Quickstart &amp; Endpoints Reference" />
+  <meta property="og:description" content="Quickstart in cURL and Python plus full reference for all 6 Google Play Store API endpoints." />
+  <meta property="og:image" content="https://nettyev.github.io/api-docs/cover-quickstart.png" />
+  <meta property="og:image:secure_url" content="https://nettyev.github.io/api-docs/cover-quickstart.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="952" />
+  <meta property="og:image:height" content="500" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Quickstart &amp; Endpoints Reference" />
+  <meta name="twitter:description" content="Quickstart in cURL and Python plus full reference for all 6 Google Play Store API endpoints." />
+  <meta name="twitter:image" content="https://nettyev.github.io/api-docs/cover-quickstart.png" />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px; color: #0f172a; line-height: 1.6; background: #f8fafc; }
+    .hero { width: 100%; border-radius: 12px; box-shadow: 0 8px 24px rgba(15,23,42,0.12); margin-bottom: 28px; }
+    h1 { font-size: 2rem; margin: 0 0 8px; }
+    h2 { margin-top: 28px; border-bottom: 1px solid #cbd5e1; padding-bottom: 6px; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px 16px; border-radius: 8px; overflow-x: auto; font-size: 13px; }
+    code { font-family: ui-monospace, Menlo, monospace; background: #e2e8f0; padding: 2px 5px; border-radius: 4px; font-size: 0.9em; }
+    pre code { background: transparent; padding: 0; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; margin: 14px 0; }
+    th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+    th { background: #eff6ff; }
+  </style>
+</head>
+<body>
+  <img class="hero" src="https://nettyev.github.io/api-docs/cover-quickstart.png" alt="Quickstart &amp; Endpoints Reference" />
+  <h1>Google Play Store Real-Time Data &amp; Reviews API — Quickstart</h1>
+  <p>Extract live Google Play Store app metadata, search rankings, paginated user reviews, top charts, developer portfolios, and competitor apps in clean JSON.</p>
+  <table><thead><tr><th>Endpoint</th><th>Purpose</th><th>Required</th></tr></thead><tbody>
+    <tr><td><code>GET /app</code></td><td>Full app metadata, rating histogram, installs, screenshots</td><td><code>app_id</code></td></tr>
+    <tr><td><code>GET /search</code></td><td>Keyword app search with free/paid filtering</td><td><code>query</code></td></tr>
+    <tr><td><code>GET /reviews</code></td><td>Paginated reviews with sort, rating filter &amp; <code>next_token</code></td><td><code>app_id</code></td></tr>
+    <tr><td><code>GET /top-charts</code></td><td>Top Free, Top Paid &amp; Top Grossing category rankings</td><td>Optional</td></tr>
+    <tr><td><code>GET /developer</code></td><td>All apps published by a developer ID or name</td><td><code>developer_id</code></td></tr>
+    <tr><td><code>GET /similar</code></td><td>Similar &amp; competing apps on Play Store</td><td><code>app_id</code></td></tr>
+  </tbody></table>
+  <h2>cURL Quickstart</h2>
+  <pre><code>curl -s "https://google-play-store-real-time-data-reviews-api.p.rapidapi.com/app?app_id=com.whatsapp&amp;gl=us&amp;hl=en" \
+  -H "X-RapidAPI-Key: YOUR_RAPIDAPI_KEY" \
+  -H "X-RapidAPI-Host: google-play-store-real-time-data-reviews-api.p.rapidapi.com"</code></pre>
+</body>
+</html>
