@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Top Charts, Developer Portfolios &amp; Competitor Discovery — Google Play Store API</title>
+  <meta name="description" content="Track Top Free, Top Paid, and Top Grossing Play Store charts, developer catalogs, and similar apps." />
+  <link rel="canonical" href="https://nettyev.github.io/api-docs/play-charts-and-competitors.html" />
+  <link rel="icon" type="image/png" href="https://nettyev.github.io/api-docs/cover-filters.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nettyev.github.io/api-docs/play-charts-and-competitors.html" />
+  <meta property="og:title" content="Top Charts, Developer Portfolios &amp; Competitor Discovery" />
+  <meta property="og:description" content="Track Top Free, Top Paid, and Top Grossing Play Store charts, developer catalogs, and similar apps." />
+  <meta property="og:image" content="https://nettyev.github.io/api-docs/cover-filters.png" />
+  <meta property="og:image:secure_url" content="https://nettyev.github.io/api-docs/cover-filters.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="952" />
+  <meta property="og:image:height" content="500" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Top Charts, Developer Portfolios &amp; Competitor Discovery" />
+  <meta name="twitter:description" content="Track Top Free, Top Paid, and Top Grossing Play Store charts, developer catalogs, and similar apps." />
+  <meta name="twitter:image" content="https://nettyev.github.io/api-docs/cover-filters.png" />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px; color: #0f172a; line-height: 1.6; background: #f8fafc; }
+    .hero { width: 100%; border-radius: 12px; box-shadow: 0 8px 24px rgba(15,23,42,0.12); margin-bottom: 28px; }
+    h1 { font-size: 2rem; margin: 0 0 8px; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px 16px; border-radius: 8px; overflow-x: auto; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <img class="hero" src="https://nettyev.github.io/api-docs/cover-filters.png" alt="Top Charts, Developer Portfolios &amp; Competitor Discovery" />
+  <h1>Top Charts, Developer Portfolios &amp; Competitor Discovery</h1>
+  <p>Monitor <code>/top-charts</code> across <code>topselling_free</code>, <code>topselling_paid</code>, and <code>topgrossing</code> by category (<code>APPLICATION</code>, <code>GAME</code>, <code>FINANCE</code>, <code>PRODUCTIVITY</code>), inspect publisher portfolios with <code>/developer</code>, and discover competing apps with <code>/similar</code>.</p>
+  <pre><code>curl -s "https://google-play-store-real-time-data-reviews-api.p.rapidapi.com/top-charts?collection=topselling_free&amp;category=FINANCE&amp;gl=us&amp;limit=20" \
+  -H "X-RapidAPI-Key: YOUR_RAPIDAPI_KEY" \
+  -H "X-RapidAPI-Host: google-play-store-real-time-data-reviews-api.p.rapidapi.com"</code></pre>
+</body>
+</html>
